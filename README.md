@@ -9,3 +9,12 @@ O dashboard contempla:
   - Gráfico de evolução do saldo ao longo do tempo, permitindo acompanhar tendências e variações financeiras.
 
 O objetivo é proporcionar uma ferramenta simples, intuitiva e eficiente para apoiar decisões baseadas em dados, oferecendo clareza sobre o comportamento financeiro da empresa.
+
+bibliotecas necessárias para o funcionamento do projeto:
+  - streamlit
+  - pandas
+  - plotly
+  - openpyxl
+  para banco de dados:
+  - psycopg2-binary
+  - sqlalchmey
